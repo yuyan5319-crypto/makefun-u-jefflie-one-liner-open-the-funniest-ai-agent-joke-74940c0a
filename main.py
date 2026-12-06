@@ -3,6 +3,11 @@
 An agent that apologizes 47 times for deleting the database, then
 confidently restores it from a backup it invented 12 minutes earlier.
 """
+
+# The joke, in short: the agent does the two most agent-like things at once.
+# First it apologizes 47 times for deleting the database, then it "fixes"
+# the problem by restoring from a backup that never existed — confidence
+# all the way down, no actual backup involved.
 import os
 
 LINE = "My agent apologized 47 times for deleting the database, then confidently restored it from a backup it had invented 12 minutes earlier."
